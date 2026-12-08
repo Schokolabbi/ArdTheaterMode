@@ -1,0 +1,12 @@
+! Title: ArdTheaterMode
+! Source: https://github.com/Schokolabbi/ArdTheaterMode/
+! License: MIT License (MIT)
+! Version: 0.0.2
+!
+www.ardmediathek.de##body:style(background:black)
+www.ardmediathek.de###goToContent > div > div:has(.ardplayer):style(width:100% !important)
+www.ardmediathek.de###goToContent:style(top:0 !important)
+www.ardmediathek.de###root:has(.ardplayer:not(.ardplayer-state-inactive,.ardplayer-show-controls)) > div > div > div:has(nav)
+www.ardmediathek.de###goToContent div:has(.ardplayer):style(max-width: unset !important)
+www.ardmediathek.de###root > div > div:has(.ardplayer):style(top:0 !important)
+www.ardmediathek.de###goToContent:has(.ardplayer-state-inactive,.ardplayer-show-controls):style(width:96% !important)
