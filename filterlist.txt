@@ -5,8 +5,9 @@
 !
 www.ardmediathek.de##body:style(background:black)
 www.ardmediathek.de###goToContent > div > div:has(.ardplayer):style(width:100% !important)
-www.ardmediathek.de###goToContent:style(top:0 !important)
-www.ardmediathek.de###root:has(.ardplayer:not(.ardplayer-state-inactive,.ardplayer-show-controls)) > div > div > div:has(nav)
+www.ardmediathek.de###goToContent:not(:has(.ardplayer-show-controls)):style(top:0 !important)
+www.ardmediathek.de###root:has(.ardplayer:not(.ardplayer-state-inactive,.ardplayer-show-controls)) > div > div > div:has(nav):not(:hover)
 www.ardmediathek.de###goToContent div:has(.ardplayer):style(max-width: unset !important)
 www.ardmediathek.de###root > div > div:has(.ardplayer):style(top:0 !important)
-www.ardmediathek.de###goToContent:has(.ardplayer-state-inactive,.ardplayer-show-controls):style(width:96% !important)
+www.ardmediathek.de##.ardplayer-header button:style(z-index:999 !important)
+www.ardmediathek.de/live###goToContent:has(.ardplayer-state-inactive,.ardplayer-show-controls):style(width:96% !important)
